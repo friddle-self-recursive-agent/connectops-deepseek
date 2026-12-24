@@ -8,7 +8,7 @@ spec:
   mode: http
   trustLevel: external
   faces: [ConnectOps]
-  ops: [model-list]
+  ops: [model-list, status]
   config:
     modelProvider: deepseek
     modelProtocol: openai-models-v1
@@ -16,3 +16,4 @@ spec:
     modelRole: chat
     agentAuthScheme: bearer
     defaultBaseUrl: https://api.deepseek.com/v1
+    modelParameters: [defaultModel, models, modelTiers, reasoningEffort]
